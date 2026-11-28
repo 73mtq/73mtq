@@ -19,4 +19,4 @@
 
 ### 笔记
 
-**[公开材料精读](https://github.com/73mtq/public-reading)**：把公开的分享会、免费资源与方法材料整理成可查的笔记，每条数字都标来源等级与复核日期。五期 Tab 星期四逐章精读约 16.6 万字，另有 98 个页面的资源索引，[在线阅读](https://73mtq.github.io/public-reading/)。
+**[公开材料精读](https://github.com/73mtq/public-reading)**：把公开的分享会、免费资源与方法材料整理成可查的笔记，每条数字都标来源等级与复核日期。Tab 星期四前五期逐章精读约 16.6 万字；另有 98 个页面、3323 条外链的资源索引，[在线阅读](https://73mtq.github.io/public-reading/)。
