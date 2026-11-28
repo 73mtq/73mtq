@@ -4,9 +4,9 @@
   <img src="assets/masthead-light.svg" alt="Taiqing Ming：Android 应用与 Python 工具">
 </picture>
 
-成都理工大学在读。做的东西大多从自己的麻烦开始：快递信息散在四个平台，就写了一个应用把它们收进同一个列表；记账总被分错类，就把分类规则重新排了一遍。
+成都理工大学在读。做的东西大多从自己的麻烦开始：快递信息散在四个平台，就写了一个应用把它们归到一处；记账总被分错类，就把分类规则重新排了一遍。
 
-一个人写完，自己先用。README 里会写明做到哪一步、哪些地方还没有验证。
+写完自己先用，用着不顺手接着改。仓库的 README 会写明做到哪一步、哪些地方还没有验证。
 
 ### 项目
 
@@ -15,7 +15,7 @@
 - **[论文翻译](https://github.com/73mtq/AI-translate)**：把整篇英文论文译成中文，保留原文排版、图片与公式，逐段校验后输出单语件与交替页的双语件。
 - **[GoodDocument](https://github.com/73mtq/goodDocument)**：配置驱动的 Word 排版工具，按 GB/T 7714 与公文格式统一页面、标题、图表题注、参考文献和页码。
 - **[刷题平台](https://github.com/73mtq/quiz-platform)**：题库与随机刷题，后端只用 Node 原生 HTTP，题库可以存本地 JSON 或 PostgreSQL，线上版本跑在 Render 上。
-- **[智径](https://github.com/73mtq/zhijing_agent)**：软件杯的多智能体学习系统，FastAPI 加 Vue 3，资源生成、路径规划与测评各由一个 Agent 负责。
+- **[智径](https://github.com/73mtq/zhijing_agent)**：中国软件杯的多智能体学习系统，FastAPI 加 Vue 3，资源生成、路径规划与测评各由一个 Agent 负责。
 
 ### 笔记
 
