@@ -19,7 +19,7 @@
   <rect x="0" y="336" width="790" height="64" fill="#24406F"/>
   <text x="52" y="46" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.6" fill="#7FA4E0">成都理工大学 · 在读</text>
   <text x="52" y="176" font-family="'Arial Black','Segoe UI Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="138" letter-spacing="-3.8" fill="#F2EDE4">TAIQING</text>
-  <text x="52" y="300" font-family="'Arial Black','Segoe UI Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="138" letter-spacing="-3.8" fill="#E2542E">MING</text>
+  <text x="46" y="300" font-family="'Arial Black','Segoe UI Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="138" letter-spacing="-3.8" fill="#E2542E">MING</text>
   <text x="895" y="84" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="30" font-weight="700" fill="#17130E">自</text>
   <text x="895" y="128" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="30" font-weight="700" fill="#17130E">己</text>
   <text x="895" y="172" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="30" font-weight="700" fill="#17130E">做</text>
